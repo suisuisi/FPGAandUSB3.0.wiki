@@ -105,7 +105,7 @@ PS：目前高级一点的FPGA（带SerDes），可以在不借助外部PHY的�
 
 <center>FT600/FT601 框图 </center>
 
-## 4、
+## 4、南京沁恒 CH569/565 
 
 
 > http://www.wch.cn/products/CH569.html
