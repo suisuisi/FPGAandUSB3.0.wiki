@@ -1,4 +1,3 @@
-# FPGA和USB3.0通信-FX3硬件设计简谈
 
 ![](https://github.com/suisuisi/FPGAandUSB3.0/blob/main/doc/FPGA%E5%92%8CUSB3.0%E9%80%9A%E4%BF%A1.png?raw=true)
 
